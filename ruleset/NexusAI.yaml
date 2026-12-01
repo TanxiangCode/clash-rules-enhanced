@@ -1,6 +1,6 @@
 # ===================================================
 # 🛡️ clash-rules-enhanced 暴瘦极速版 (L1 专属补丁)
-# 📊 精简条目: 101 条
+# 📊 精简条目: 102 条
 # ===================================================
 payload:
   - DOMAIN,ai.google.dev
@@ -88,6 +88,7 @@ payload:
   - DOMAIN-SUFFIX,openaiapi-site.azureedge.net
   - DOMAIN-SUFFIX,openaicom.imgix.net
   - DOMAIN-SUFFIX,openart.ai
+  - DOMAIN-SUFFIX,opencode.ai
   - DOMAIN-SUFFIX,perplexity.ai
   - DOMAIN-SUFFIX,poe.com
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
