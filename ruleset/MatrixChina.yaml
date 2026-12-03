@@ -1,6 +1,6 @@
 # ===================================================
 # 🛡️ clash-rules-enhanced 暴瘦极速版 (L1 专属补丁)
-# 📊 精简条目: 29542 条
+# 📊 精简条目: 29544 条
 # ===================================================
 payload:
   - DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
@@ -17,6 +17,7 @@ payload:
   - DOMAIN,btrace.qq.com
   - DOMAIN,cdn.hiphotos.baidu.com
   - DOMAIN,cdnstatic.tencentcs.com
+  - DOMAIN,challenges.cloudflare-cn.com
   - DOMAIN,cn.download.nvidia.com
   - DOMAIN,comet.jianguoyun.com
   - DOMAIN,config.ubnt.com
@@ -6500,6 +6501,7 @@ payload:
   - DOMAIN-SUFFIX,shanghaiqihu.cn
   - DOMAIN-SUFFIX,shanghaiqihu.com
   - DOMAIN-SUFFIX,shangketang.com
+  - DOMAIN-SUFFIX,shangri-la.com
   - DOMAIN-SUFFIX,shangyouxuan.com
   - DOMAIN-SUFFIX,shangzhibo.tv
   - DOMAIN-SUFFIX,shankejingling.com
