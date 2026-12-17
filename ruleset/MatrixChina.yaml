@@ -1,9 +1,8 @@
 # ===================================================
 # 🛡️ clash-rules-enhanced 暴瘦极速版 (L1 专属补丁)
-# 📊 精简条目: 29544 条
+# 📊 精简条目: 29543 条
 # ===================================================
 payload:
-  - DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - DOMAIN,account.synology.com
   - DOMAIN,acg.tv
   - DOMAIN,als.baidu.com
