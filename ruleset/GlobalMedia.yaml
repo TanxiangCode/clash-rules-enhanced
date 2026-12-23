@@ -1,6 +1,6 @@
 # ===================================================
 # 🛡️ clash-rules-enhanced 暴瘦极速版 (L1 专属补丁)
-# 📊 精简条目: 3475 条
+# 📊 精简条目: 3473 条
 # ===================================================
 payload:
   - DOMAIN,1-fss24-s0.streamhoster.com
@@ -1036,8 +1036,6 @@ payload:
   - DOMAIN-SUFFIX,20thcenturystudios.jp
   - DOMAIN-SUFFIX,285286.xyz
   - DOMAIN-SUFFIX,71.am
-  - DOMAIN-SUFFIX,71edge.com
-  - DOMAIN-SUFFIX,71edge.net
   - DOMAIN-SUFFIX,9nali.com
   - DOMAIN-SUFFIX,abc-studios.com
   - DOMAIN-SUFFIX,abc.com
