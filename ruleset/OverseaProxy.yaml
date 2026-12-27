@@ -1,6 +1,6 @@
 # ===================================================
 # 🛡️ clash-rules-enhanced 暴瘦极速版 (L1 专属补丁)
-# 📊 精简条目: 1471 条
+# 📊 精简条目: 1469 条
 # ===================================================
 payload:
   - DOMAIN,api.mixpanel.com
@@ -1054,7 +1054,6 @@ payload:
   - DOMAIN-SUFFIX,oculusvr.com
   - DOMAIN-SUFFIX,office
   - DOMAIN-SUFFIX,office.com
-  - DOMAIN-SUFFIX,office.net
   - DOMAIN-SUFFIX,office365-net.cn
   - DOMAIN-SUFFIX,office365.cn
   - DOMAIN-SUFFIX,office365.com
@@ -1278,7 +1277,6 @@ payload:
   - DOMAIN-SUFFIX,windowsphone-int.com
   - DOMAIN-SUFFIX,windowsphone.com
   - DOMAIN-SUFFIX,windowssearch.com
-  - DOMAIN-SUFFIX,windowsupdate.com
   - DOMAIN-SUFFIX,winhec.com
   - DOMAIN-SUFFIX,winhec.net
   - DOMAIN-SUFFIX,winmp.cn

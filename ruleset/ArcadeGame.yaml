@@ -1,6 +1,6 @@
 # ===================================================
 # 🛡️ clash-rules-enhanced 暴瘦极速版 (L1 专属补丁)
-# 📊 精简条目: 753 条
+# 📊 精简条目: 752 条
 # ===================================================
 payload:
   - DOMAIN,blizzard.nefficient.co.kr
@@ -202,7 +202,6 @@ payload:
   - DOMAIN-SUFFIX,imageworks.com
   - DOMAIN-SUFFIX,industrialtoys.com
   - DOMAIN-SUFFIX,instituteofwar.org
-  - DOMAIN-SUFFIX,juequling.com
   - DOMAIN-SUFFIX,kirbysepicyarn.com
   - DOMAIN-SUFFIX,kirbysuperstarultra.com
   - DOMAIN-SUFFIX,kyurem.com
