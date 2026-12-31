@@ -1,12 +1,13 @@
 # ===================================================
 # 🛡️ clash-rules-enhanced 暴瘦极速版 (L1 专属补丁)
-# 📊 精简条目: 29587 条
+# 📊 精简条目: 29591 条
 # ===================================================
 payload:
   - DOMAIN,account.synology.com
   - DOMAIN,acg.tv
   - DOMAIN,als.baidu.com
   - DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net
+  - DOMAIN,api.deepseek.com
   - DOMAIN,apiintl.biliapi.net
   - DOMAIN,app.jianguoyun.com
   - DOMAIN,app.viayoo.com
@@ -3789,6 +3790,7 @@ payload:
   - DOMAIN-SUFFIX,huayi.cn
   - DOMAIN-SUFFIX,huayiweibo.com
   - DOMAIN-SUFFIX,huayiyuan.com
+  - DOMAIN-SUFFIX,huazhu.com
   - DOMAIN-SUFFIX,hudong100.cn
   - DOMAIN-SUFFIX,hudong100.com
   - DOMAIN-SUFFIX,hudong100.net
@@ -3870,12 +3872,14 @@ payload:
   - DOMAIN-SUFFIX,hwlchain.com
   - DOMAIN-SUFFIX,hwmap.cn
   - DOMAIN-SUFFIX,hwocloud.com
+  - DOMAIN-SUFFIX,hworld.com
   - DOMAIN-SUFFIX,hwpan.com
   - DOMAIN-SUFFIX,hwtelcloud.com
   - DOMAIN-SUFFIX,hwtrip.com
   - DOMAIN-SUFFIX,hwwt8.com
   - DOMAIN-SUFFIX,hycdn.cn
   - DOMAIN-SUFFIX,hycdn.com
+  - DOMAIN-SUFFIX,hypergryph.com
   - DOMAIN-SUFFIX,hypersnap.net
   - DOMAIN-SUFFIX,hzcnc.com
   - DOMAIN-SUFFIX,hzdtv.tv
